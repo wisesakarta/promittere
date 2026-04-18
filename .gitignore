@@ -1,0 +1,27 @@
+# Android/Gradle
+.gradle/
+build/
+*/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Local machine config
+local.properties
+
+# Logs and temp
+*.log
+*.tmp
+*.bak
+
+# Project-specific generated artifacts
+artifacts/
+
+# Local screenshots for progress tracking (non-source)
+screen1.png
+screen2.png
